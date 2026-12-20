@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/static/css/main.84d9a23e.css",
+    "main.js": "/static/js/main.0874831f.js",
+    "static/js/788.9d9f759f.chunk.js": "/static/js/788.9d9f759f.chunk.js",
+    "static/js/454.0247d312.chunk.js": "/static/js/454.0247d312.chunk.js",
+    "static/js/204.be56ac40.chunk.js": "/static/js/204.be56ac40.chunk.js",
+    "static/media/movie3.png": "/static/media/movie3.8f837f75da6b7c793e14.png",
+    "static/media/gmart.png": "/static/media/gmart.d7eff7a58a8c90386866.png",
+    "static/media/housing.png": "/static/media/housing.52a289684d2e68f8c0c2.png",
+    "static/media/connectio.png": "/static/media/connectio.0db72ec1116c1854e4a2.png",
+    "static/media/weather.png": "/static/media/weather.1511f04674d89f2d33f9.png",
+    "static/media/gtr.png": "/static/media/gtr.dd069f1d2ab59a1ad921.png",
+    "static/media/tic.png": "/static/media/tic.597b41dce05390750e18.png",
+    "static/media/sfAdmin.jpg": "/static/media/sfAdmin.6c238854e0cae5c16523.jpg",
+    "static/media/sfJS.jpg": "/static/media/sfJS.7e596b58c95996ee5299.jpg",
+    "static/media/sfPD1.jpg": "/static/media/sfPD1.eb0d889aabbde05a0272.jpg",
+    "static/media/th.png": "/static/media/th.5bc6c693905e3292ab44.png",
+    "static/media/node.png": "/static/media/node.6f01b9a14007c12aee86.png",
+    "static/media/mongodb.svg": "/static/media/mongodb.153b7b440efa05666029a47da0d0baa0.svg",
+    "static/media/fire.png": "/static/media/fire.65c4fe9f7eb228db7a4c.png",
+    "static/media/react.svg": "/static/media/react.e27571eaed899c642345e71163624ef9.svg",
+    "static/media/html.svg": "/static/media/html.e7638e3676622c76a46ece6c46136fd4.svg",
+    "static/media/css.svg": "/static/media/css.e7a9de36d9335d92932e93eb3b32deb9.svg",
+    "static/media/bootstrap.svg": "/static/media/bootstrap.527d0fc09fb3280153c26f0046a517a9.svg",
+    "static/media/js.svg": "/static/media/js.fd46ca41839433d73577989d86eb2fe2.svg",
+    "index.html": "/index.html",
+    "main.84d9a23e.css.map": "/static/css/main.84d9a23e.css.map",
+    "main.0874831f.js.map": "/static/js/main.0874831f.js.map",
+    "788.9d9f759f.chunk.js.map": "/static/js/788.9d9f759f.chunk.js.map",
+    "454.0247d312.chunk.js.map": "/static/js/454.0247d312.chunk.js.map",
+    "204.be56ac40.chunk.js.map": "/static/js/204.be56ac40.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84d9a23e.css",
+    "static/js/main.0874831f.js"
+  ]
+}
