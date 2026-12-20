@@ -1,0 +1,333 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&display=swap");
+:root {
+  --bs-body-font-family: "Raleway", sans-serif;
+  --pri: #ffffff;
+  --sec: #ef4444;
+  --bg: #0a0a0a;
+  --bg-sec: #111111;
+  --border: rgba(255, 255, 255, 0.08);
+  --text-muted: #a1a1aa;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+}
+html,
+body,
+#root,
+.App {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: var(--bg);
+  color: white;
+}
+body {
+  overflow-x: hidden;
+}
+/*******************************************************************************/
+/* HEADER */
+/*******************************************************************************/
+.header {
+  width: 100%;
+  min-height: 64px;
+  top: 0;
+  left: 0;
+  background: rgba(10, 10, 10, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+}
+.header-container {
+  width: 100%;
+  max-width: 1250px;
+  min-height: 64px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+}
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.brand-name {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.header .nav-link {
+  position: relative;
+  padding: 9px 14px !important;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+.header .nav-link:hover {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.header .nav-link.active {
+  color: white;
+}
+.header .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2px;
+  background-color: var(--sec);
+  border-radius: 10px;
+}
+.header .contact-btn {
+  margin-left: 14px;
+  padding: 8px 18px !important;
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+.header .contact-btn:hover {
+  color: black !important;
+  background-color: white;
+  border-color: white;
+}
+.header .contact-btn::after {
+  display: none !important;
+}
+.navbar-toggle {
+  padding: 5px;
+  border: none;
+  box-shadow: none !important;
+}
+.navbar-toggle:focus {
+  box-shadow: none;
+}
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+/*******************************************************************************/
+/* ABOUT */
+/*******************************************************************************/
+.about {
+  min-height: calc(100vh - 64px);
+  height: max-content;
+  padding-top: 64px;
+}
+.main {
+  position: relative;
+  min-height: calc(100vh - 64px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main .title {
+  position: absolute;
+  top: 80px;
+  font-size: 80px;
+  font-weight: 900;
+}
+.main .title h1 {
+  margin: 0;
+}
+.main .title .subtitle {
+  margin-top: 8px;
+  font-size: 40px;
+  text-align: center;
+  color: rgb(255 255 255 / 30%);
+}
+.main .card {
+  width: 400px;
+  height: 400px;
+  margin: 20px;
+  background-color: #171717;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.main .card1 {
+  width: 400px;
+  height: 400px;
+  margin: 20px;
+  background-color: #0f0f0f;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.main .dp img {
+  position: absolute;
+  top: 400px;
+  left: 200px;
+  width: 250px;
+  border-radius: 50%;
+}
+.trailhead {
+  display: flex;
+  justify-content: center;
+}
+.trailhead img {
+  width: 70%;
+}
+/*******************************************************************************/
+/* CERTIFICATES */
+/*******************************************************************************/
+.certificates {
+  min-height: 80vh;
+  padding-top: 80px;
+}
+/*******************************************************************************/
+/* PROJECTS */
+/*******************************************************************************/
+.projects {
+  min-height: 80vh;
+  padding-top: 80px;
+}
+/*******************************************************************************/
+/* FOOTER */
+/*******************************************************************************/
+.footer {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #a1a1a1;
+  background-color: var(--bg);
+  border-top: 1px solid var(--border);
+}
+.copyright {
+  margin: 0;
+  font-style: italic;
+}
+.copyright a {
+  color: var(--sec);
+  text-decoration: none;
+  transition: opacity 0.1s ease-in-out;
+}
+.copyright a:hover {
+  opacity: 0.75;
+}
+/*******************************************************************************/
+/* TABLET */
+/*******************************************************************************/
+@media (max-width: 991px) {
+  .header {
+    min-height: 64px;
+  }
+  .header-container {
+    padding: 0 20px;
+  }
+  .navbar-collapse {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 15px;
+    background-color: #111111;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  .nav-links {
+    align-items: stretch;
+    gap: 4px;
+  }
+  .header .nav-link {
+    text-align: left;
+  }
+  .header .nav-link.active::after {
+    display: none;
+  }
+  .header .nav-link.active {
+    background-color: #1c1c1c;
+  }
+  .header .contact-btn {
+    margin: 10px 0 0;
+    text-align: center;
+  }
+  .main .title {
+    top: 70px;
+    font-size: 60px;
+  }
+  .main .title .subtitle {
+    font-size: 30px;
+  }
+  .main .dp img {
+    position: static;
+    width: 220px;
+  }
+}
+/*******************************************************************************/
+/* MOBILE */
+/*******************************************************************************/
+@media (max-width: 576px) {
+  .header-container {
+    padding: 0 15px;
+  }
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+  .brand-name {
+    font-size: 18px;
+  }
+  .about {
+    padding-top: 64px;
+  }
+  .main {
+    min-height: calc(100vh - 64px);
+    padding: 80px 15px 40px;
+    flex-direction: column;
+  }
+  .main .title {
+    position: static;
+    font-size: 42px;
+  }
+  .main .title .subtitle {
+    font-size: 22px;
+  }
+  .main .card,
+  .main .card1 {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    min-height: 300px;
+    margin: 10px 0;
+  }
+  .main .dp img {
+    position: static;
+    width: 180px;
+  }
+  .trailhead img {
+    width: 100%;
+  }
+  .certificates,
+  .projects {
+    padding-top: 70px;
+  }
+  .footer {
+    padding: 20px 15px;
+  }
+}
