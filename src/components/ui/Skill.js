@@ -8,12 +8,6 @@ const Skill = ({ id, img, name }) => {
     <article
       className="skill"
       ref={target}
-      key={id}
-      style={{
-        display: "inline-block",
-        margin: "20px 20px",
-        position: "relative",
-      }}
       onMouseEnter={() => setShow(true)}
       onMouseLeave={() => setShow(false)}
     >

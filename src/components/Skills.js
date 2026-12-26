@@ -11,16 +11,9 @@ const Skills = () => {
           <div className="skills-section">
             <h3>Skills</h3>
             <div className="panel skills-panel">
-              <div
-                style={{
-                  margin: "auto",
-                  display: "flex",
-                  flexWrap: "wrap",
-                  justifyContent: "center",
-                  alignItems: "center",
-                }}
-              >
+              <div className="skills-list">
                 {skills.map((skill) => {
+                  console.log(skill.name, skill.img);
                   return <Skill key={skill.id} {...skill} />;
                 })}
               </div>
