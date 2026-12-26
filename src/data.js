@@ -77,7 +77,7 @@ export const projects = [
     img: aiagent,
     url: "https://candidate-profile-agent-iota.vercel.app/",
     git: "https://github.com/chirag299051/Candidate-Profile-AI-Agent",
-    techArr: ["REACT", "EXPRESS", "MONGODB", "GEMINI"],
+    techArr: ["REACT", "EXPRESS", "GEMINI"],
     desc: "AI-powered Candidate Profile Agent.",
     type: "none;",
   },

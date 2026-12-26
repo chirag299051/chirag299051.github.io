@@ -12,7 +12,7 @@ const Projects = () => {
               key={project.id}
               img={project.img}
               title={project.title}
-              description={project.description}
+              description={project.techArr}
               link={project.git}
             />
           ))}
